@@ -1,0 +1,1075 @@
+2026-12-26 15:38:35,166 INFO aiogram.dispatcher: Start polling
+2026-12-26 15:38:38,688 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 15:39:13,822 INFO aiogram.event: Update id=835500894 is handled. Duration 1093 ms by bot id=9041221061
+2026-12-26 15:39:18,675 INFO aiogram.event: Update id=835500895 is handled. Duration 265 ms by bot id=9041221061
+2026-12-26 15:39:26,007 INFO aiogram.event: Update id=835500896 is handled. Duration 634 ms by bot id=9041221061
+2026-12-26 15:39:31,101 INFO aiogram.event: Update id=835500897 is handled. Duration 344 ms by bot id=9041221061
+2026-12-26 15:39:32,541 INFO aiogram.event: Update id=835500898 is handled. Duration 289 ms by bot id=9041221061
+2026-12-26 15:39:40,013 INFO aiogram.event: Update id=835500899 is handled. Duration 368 ms by bot id=9041221061
+2026-12-26 15:41:13,675 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 15:41:13,676 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 15:41:13,676 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 15:41:13,932 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 15:52:59,846 INFO aiogram.dispatcher: Start polling
+2026-12-26 15:53:01,645 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 15:53:18,279 INFO aiogram.event: Update id=835500900 is handled. Duration 584 ms by bot id=9041221061
+2026-12-26 15:53:20,526 INFO aiogram.event: Update id=835500901 is handled. Duration 243 ms by bot id=9041221061
+2026-12-26 15:53:23,515 INFO aiogram.event: Update id=835500902 is handled. Duration 311 ms by bot id=9041221061
+2026-12-26 15:53:26,727 INFO aiogram.event: Update id=835500903 is handled. Duration 312 ms by bot id=9041221061
+2026-12-26 15:53:29,072 INFO aiogram.event: Update id=835500904 is handled. Duration 1221 ms by bot id=9041221061
+2026-12-26 15:55:01,330 INFO aiogram.event: Update id=835500905 is handled. Duration 767 ms by bot id=9041221061
+2026-12-26 16:01:17,505 INFO aiogram.event: Update id=835500906 is handled. Duration 1408 ms by bot id=9041221061
+2026-12-26 16:01:53,444 ERROR bot: Ошибка обработчика
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client_reqrep.py", line 745, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\streams.py", line 716, in read
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 22, in _call
+    async with self.session.post(self.base + method, json=params) as resp:
+               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 1756, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 900, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 878, in _connect_and_send_request
+    await resp.start(conn)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client_reqrep.py", line 740, in start
+    with self._timer:
+         ^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\helpers.py", line 759, in __exit__
+    raise asyncio.TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 150, in check
+    await sync_orders([order], call.bot, db, crypto, config)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\payments.py", line 26, in sync_orders
+    for inv in await crypto.invoices(list(by_invoice)):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 46, in invoices
+    result = await self._call("getInvoices", invoice_ids=",".join(map(str, ids)), count=len(ids))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 25, in _call
+    raise CryptoPayError(f"{method}: {type(e).__name__}") from e
+bot.cryptopay.CryptoPayError: getInvoices: TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 152, in check
+    await call.answer("Платёжный сервис не отвечает, попробуйте позже", show_alert=True)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 244, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 130, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-12-26 16:01:53,641 INFO aiogram.event: Update id=835500907 is not handled. Duration 24947 ms by bot id=9041221061
+2026-12-26 16:01:53,642 ERROR aiogram.event: Cause exception while process update id=835500907 by bot id=9041221061
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client_reqrep.py", line 745, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\streams.py", line 716, in read
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 22, in _call
+    async with self.session.post(self.base + method, json=params) as resp:
+               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 1756, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 900, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 878, in _connect_and_send_request
+    await resp.start(conn)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client_reqrep.py", line 740, in start
+    with self._timer:
+         ^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\helpers.py", line 759, in __exit__
+    raise asyncio.TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 150, in check
+    await sync_orders([order], call.bot, db, crypto, config)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\payments.py", line 26, in sync_orders
+    for inv in await crypto.invoices(list(by_invoice)):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 46, in invoices
+    result = await self._call("getInvoices", invoice_ids=",".join(map(str, ids)), count=len(ids))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 25, in _call
+    raise CryptoPayError(f"{method}: {type(e).__name__}") from e
+bot.cryptopay.CryptoPayError: getInvoices: TimeoutError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 152, in check
+    await call.answer("Платёжный сервис не отвечает, попробуйте позже", show_alert=True)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 244, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 130, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 387, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 170, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 31, in __call__
+    response = await self.router.propagate_event(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\main.py", line 46, in on_error
+    await event.update.callback_query.answer("Произошла ошибка, попробуйте ещё раз", show_alert=True)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 244, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 130, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-12-26 16:01:56,723 INFO aiogram.event: Update id=835500908 is handled. Duration 475 ms by bot id=9041221061
+2026-12-26 16:01:56,919 INFO aiogram.event: Update id=835500909 is handled. Duration 670 ms by bot id=9041221061
+2026-12-26 16:07:44,872 ERROR payments: Ошибка проверки платежей
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 900, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 854, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\connector.py", line 665, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\connector.py", line 1263, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\connector.py", line 1610, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\connector.py", line 1322, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 89, in start_connection
+    sock, _, _ = await _staggered.staggered_race(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohappyeyeballs\_staggered.py", line 155, in staggered_race
+    done = await _wait_one(
+           ^^^^^^^^^^^^^^^^
+        (*tasks, start_next) if start_next else tasks, loop
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohappyeyeballs\_staggered.py", line 36, in _wait_one
+    return await wait_next
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 22, in _call
+    async with self.session.post(self.base + method, json=params) as resp:
+               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 1756, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 737, in _request
+    with timer:
+         ^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\helpers.py", line 759, in __exit__
+    raise asyncio.TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\payments.py", line 51, in watch_payments
+    await sync_orders(orders[i:i + 100], bot, db, crypto, config)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\payments.py", line 26, in sync_orders
+    for inv in await crypto.invoices(list(by_invoice)):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 46, in invoices
+    result = await self._call("getInvoices", invoice_ids=",".join(map(str, ids)), count=len(ids))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 25, in _call
+    raise CryptoPayError(f"{method}: {type(e).__name__}") from e
+bot.cryptopay.CryptoPayError: getInvoices: TimeoutError
+2026-12-26 16:07:59,089 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-12-26 16:07:59,110 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 16:08:21,171 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+2026-12-26 16:08:21,172 WARNING aiogram.dispatcher: Sleep for 1.340746 seconds and try again... (tryings = 1, bot id = 9041221061)
+2026-12-26 16:08:33,466 INFO aiogram.dispatcher: Connection established (tryings = 2, bot id = 9041221061)
+2026-12-26 16:17:51,823 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-12-26 16:17:51,841 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 16:18:00,263 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Подключение к сети было разорвано локальной системой]
+2026-12-26 16:18:00,309 WARNING aiogram.dispatcher: Sleep for 1.244304 seconds and try again... (tryings = 1, bot id = 9041221061)
+2026-12-26 16:18:00,326 ERROR payments: Ошибка проверки платежей
+Traceback (most recent call last):
+  File "C:\Users\jungl\AppData\Local\Programs\Python\Python315\Lib\asyncio\proactor_events.py", line 293, in _loop_reading
+    length = fut.result()
+  File "C:\Users\jungl\AppData\Local\Programs\Python\Python315\Lib\asyncio\windows_events.py", line 810, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Users\jungl\AppData\Local\Programs\Python\Python315\Lib\asyncio\windows_events.py", line 462, in finish_socket_func
+    return ov.getresult()
+           ~~~~~~~~~~~~^^
+ConnectionAbortedError: [WinError 1236] Подключение к сети было разорвано локальной системой
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 22, in _call
+    async with self.session.post(self.base + method, json=params) as resp:
+               ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 1756, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 900, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client.py", line 878, in _connect_and_send_request
+    await resp.start(conn)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\client_reqrep.py", line 745, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiohttp\streams.py", line 716, in read
+    await self._waiter
+aiohttp.client_exceptions.ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\payments.py", line 51, in watch_payments
+    await sync_orders(orders[i:i + 100], bot, db, crypto, config)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\payments.py", line 26, in sync_orders
+    for inv in await crypto.invoices(list(by_invoice)):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 46, in invoices
+    result = await self._call("getInvoices", invoice_ids=",".join(map(str, ids)), count=len(ids))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\cryptopay.py", line 25, in _call
+    raise CryptoPayError(f"{method}: {type(e).__name__}") from e
+bot.cryptopay.CryptoPayError: getInvoices: ClientOSError
+2026-12-26 16:18:03,420 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Подключение к сети было разорвано локальной системой]
+2026-12-26 16:18:03,455 WARNING aiogram.dispatcher: Sleep for 1.523435 seconds and try again... (tryings = 2, bot id = 9041221061)
+2026-12-26 16:18:04,999 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-12-26 16:18:05,000 WARNING aiogram.dispatcher: Sleep for 1.932736 seconds and try again... (tryings = 3, bot id = 9041221061)
+2026-12-26 16:18:06,935 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-12-26 16:18:06,935 WARNING aiogram.dispatcher: Sleep for 2.615097 seconds and try again... (tryings = 4, bot id = 9041221061)
+2026-12-26 16:18:19,987 INFO aiogram.dispatcher: Connection established (tryings = 5, bot id = 9041221061)
+2026-12-26 16:25:48,434 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 16:25:48,435 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 16:25:48,435 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 16:25:48,694 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 16:36:19,327 INFO aiogram.dispatcher: Start polling
+2026-12-26 16:36:34,042 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 16:36:53,627 INFO aiogram.dispatcher: Start polling
+2026-12-26 16:36:56,395 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 16:36:57,194 INFO aiogram.event: Update id=835500914 is handled. Duration 631 ms by bot id=9041221061
+2026-12-26 16:36:57,546 INFO aiogram.event: Update id=835500910 is handled. Duration 985 ms by bot id=9041221061
+2026-12-26 16:36:57,626 INFO aiogram.event: Update id=835500913 is handled. Duration 1064 ms by bot id=9041221061
+2026-12-26 16:36:59,422 INFO aiogram.event: Update id=835500911 is handled. Duration 2860 ms by bot id=9041221061
+2026-12-26 16:37:06,552 INFO aiogram.event: Update id=835500915 is handled. Duration 163 ms by bot id=9041221061
+2026-12-26 16:37:11,184 ERROR bot: Ошибка обработчика
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 53, in start
+    await message.answer(WELCOME, reply_markup=kb.main_menu())
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-12-26 16:37:11,781 INFO aiogram.event: Update id=835500912 is handled. Duration 15219 ms by bot id=9041221061
+2026-12-26 16:38:34,775 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 16:38:34,778 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 16:38:34,778 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 16:38:35,036 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 16:42:36,289 INFO aiogram.dispatcher: Start polling
+2026-12-26 16:42:52,658 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 16:43:20,416 INFO aiogram.dispatcher: Start polling
+2026-12-26 16:43:21,100 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 16:43:22,060 INFO aiogram.event: Update id=835500916 is handled. Duration 851 ms by bot id=9041221061
+2026-12-26 16:43:30,874 INFO aiogram.event: Update id=835500917 is handled. Duration 137 ms by bot id=9041221061
+2026-12-26 16:45:04,997 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 16:45:05,000 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 16:45:05,000 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 16:45:05,257 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 16:47:13,105 INFO aiogram.dispatcher: Start polling
+2026-12-26 16:47:39,872 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 16:54:32,019 INFO aiogram.dispatcher: Start polling
+2026-12-26 16:54:53,048 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 16:55:00,706 INFO aiogram.event: Update id=835500918 is handled. Duration 6232 ms by bot id=9041221061
+2026-12-26 16:55:12,957 ERROR bot: Ошибка обработчика
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\panel.py", line 73, in money
+    await message.answer(await price_report(db))
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-12-26 16:55:13,768 INFO aiogram.event: Update id=835500920 is handled. Duration 850 ms by bot id=9041221061
+2026-12-26 16:55:29,102 INFO aiogram.event: Update id=835500919 is not handled. Duration 32463 ms by bot id=9041221061
+2026-12-26 16:55:29,103 ERROR aiogram.event: Cause exception while process update id=835500919 by bot id=9041221061
+TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 387, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 170, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 31, in __call__
+    response = await self.router.propagate_event(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\main.py", line 52, in on_error
+    await event.update.message.answer("Произошла ошибка, попробуйте ещё раз.")
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-12-26 16:55:40,339 INFO aiogram.event: Update id=835500921 is handled. Duration 194 ms by bot id=9041221061
+2026-12-26 16:55:45,229 INFO aiogram.event: Update id=835500922 is handled. Duration 157 ms by bot id=9041221061
+2026-12-26 16:56:11,834 INFO aiogram.event: Update id=835500923 is handled. Duration 158 ms by bot id=9041221061
+2026-12-26 16:57:53,674 INFO aiogram.event: Update id=835500924 is handled. Duration 803 ms by bot id=9041221061
+2026-12-26 16:57:56,833 INFO aiogram.event: Update id=835500925 is handled. Duration 497 ms by bot id=9041221061
+2026-12-26 16:58:06,703 INFO aiogram.event: Update id=835500926 is handled. Duration 113 ms by bot id=9041221061
+2026-12-26 17:02:15,038 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 17:02:15,040 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 17:02:15,041 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 17:02:15,234 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 17:02:51,688 INFO aiogram.dispatcher: Start polling
+2026-12-26 17:02:53,379 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 17:02:54,746 INFO aiogram.event: Update id=835500929 is handled. Duration 1256 ms by bot id=9041221061
+2026-12-26 17:02:54,850 INFO aiogram.event: Update id=835500927 is handled. Duration 1363 ms by bot id=9041221061
+2026-12-26 17:02:59,432 INFO aiogram.event: Update id=835500930 is handled. Duration 779 ms by bot id=9041221061
+2026-12-26 17:03:02,659 INFO aiogram.event: Update id=835500931 is handled. Duration 1619 ms by bot id=9041221061
+2026-12-26 17:03:04,419 INFO aiogram.event: Update id=835500932 is handled. Duration 464 ms by bot id=9041221061
+2026-12-26 17:03:06,370 INFO aiogram.event: Update id=835500933 is handled. Duration 398 ms by bot id=9041221061
+2026-12-26 17:03:08,095 ERROR bot: Ошибка обработчика
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 54, in start
+    await message.answer(WELCOME, reply_markup=kb.main_menu())
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-12-26 17:03:08,204 INFO aiogram.event: Update id=835500934 is handled. Duration 392 ms by bot id=9041221061
+2026-12-26 17:03:08,371 INFO aiogram.event: Update id=835500928 is handled. Duration 14883 ms by bot id=9041221061
+2026-12-26 17:03:12,138 INFO aiogram.event: Update id=835500935 is handled. Duration 1017 ms by bot id=9041221061
+2026-12-26 17:03:22,316 INFO payments: Заказ 2 оплачен
+2026-12-26 17:03:27,034 INFO admin: Админ 1566056524: заказ 2 paid -> processing
+2026-12-26 17:03:27,346 INFO aiogram.event: Update id=835500936 is handled. Duration 323 ms by bot id=9041221061
+2026-12-26 17:03:42,285 INFO admin: Админ 1566056524: заказ 2 processing -> failed
+2026-12-26 17:03:42,654 INFO aiogram.event: Update id=835500937 is handled. Duration 380 ms by bot id=9041221061
+2026-12-26 17:03:50,009 INFO admin: Админ 1566056524: заказ 2 failed -> processing
+2026-12-26 17:03:50,401 INFO aiogram.event: Update id=835500938 is handled. Duration 405 ms by bot id=9041221061
+2026-12-26 17:03:52,860 INFO admin: Админ 1566056524: заказ 2 processing -> delivered
+2026-12-26 17:03:53,280 INFO aiogram.event: Update id=835500939 is handled. Duration 434 ms by bot id=9041221061
+2026-12-26 17:03:56,682 INFO aiogram.event: Update id=835500940 is handled. Duration 173 ms by bot id=9041221061
+2026-12-26 17:04:01,210 INFO aiogram.event: Update id=835500941 is handled. Duration 254 ms by bot id=9041221061
+2026-12-26 17:04:39,090 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 17:04:39,093 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 17:04:39,094 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 17:04:39,363 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 17:20:03,833 INFO aiogram.dispatcher: Start polling
+2026-12-26 17:20:06,749 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 17:20:31,226 INFO aiogram.event: Update id=835500942 is handled. Duration 3685 ms by bot id=9041221061
+2026-12-26 17:20:31,453 ERROR bot: Ошибка обработчика
+Traceback (most recent call last):
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 177, in history
+    await show(call, "🧾 <b>История покупок</b>\n\n" + ("\n".join(lines) or "Покупок пока нет."), kb.back())
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 47, in show
+    await call.message.edit_text(text, reply_markup=markup)
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 244, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\jungl\Downloads\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 130, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-12-26 17:20:31,681 INFO aiogram.event: Update id=835500943 is handled. Duration 1256 ms by bot id=9041221061
+2026-12-26 17:20:35,722 INFO aiogram.event: Update id=835500945 is handled. Duration 272 ms by bot id=9041221061
+2026-12-26 17:20:36,307 INFO aiogram.event: Update id=835500944 is handled. Duration 2921 ms by bot id=9041221061
+2026-12-26 17:20:42,680 INFO aiogram.event: Update id=835500946 is handled. Duration 281 ms by bot id=9041221061
+2026-12-26 17:20:47,062 INFO aiogram.event: Update id=835500947 is handled. Duration 272 ms by bot id=9041221061
+2026-12-26 17:20:48,407 INFO aiogram.event: Update id=835500948 is handled. Duration 246 ms by bot id=9041221061
+2026-12-26 17:20:51,061 INFO aiogram.event: Update id=835500949 is handled. Duration 269 ms by bot id=9041221061
+2026-12-26 17:20:54,645 INFO aiogram.event: Update id=835500950 is handled. Duration 291 ms by bot id=9041221061
+2026-12-26 17:32:34,862 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-12-26 17:32:34,864 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 17:32:47,689 INFO aiogram.dispatcher: Connection established (tryings = 1, bot id = 9041221061)
+2026-12-26 17:41:44,230 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 17:41:44,232 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 17:41:44,233 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 17:41:44,490 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 17:46:45,654 INFO aiogram.dispatcher: Start polling
+2026-12-26 17:46:46,484 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 17:48:05,086 INFO aiogram.event: Update id=835500951 is handled. Duration 982 ms by bot id=9041221061
+2026-12-26 17:49:37,436 INFO aiogram.event: Update id=835500952 is handled. Duration 341 ms by bot id=9041221061
+2026-12-26 17:49:39,454 INFO aiogram.event: Update id=835500953 is handled. Duration 357 ms by bot id=9041221061
+2026-12-26 17:49:40,527 INFO aiogram.event: Update id=835500954 is handled. Duration 272 ms by bot id=9041221061
+2026-12-26 17:49:41,687 INFO aiogram.event: Update id=835500955 is handled. Duration 441 ms by bot id=9041221061
+2026-12-26 17:49:42,843 INFO aiogram.event: Update id=835500956 is handled. Duration 246 ms by bot id=9041221061
+2026-12-26 17:50:04,917 INFO aiogram.event: Update id=835500957 is handled. Duration 20176 ms by bot id=9041221061
+2026-12-26 17:55:04,244 INFO aiogram.dispatcher: Start polling
+2026-12-26 17:55:04,913 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 17:55:44,758 ERROR bot: Ошибка обработчика
+Traceback (most recent call last):
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 193, in support_command
+    await message.answer(support_text(config), reply_markup=kb.back())
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-12-26 17:55:46,081 INFO aiogram.event: Update id=835500958 is handled. Duration 16209 ms by bot id=9041221061
+2026-12-26 17:56:10,113 INFO aiogram.event: Update id=835500959 is handled. Duration 523 ms by bot id=9041221061
+2026-12-26 18:00:29,361 INFO aiogram.event: Update id=835500960 is handled. Duration 1025 ms by bot id=9041221061
+2026-12-26 18:00:40,340 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+2026-12-26 18:00:40,357 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 18:01:01,633 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:01:22,743 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:01:38,276 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:01:59,326 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:02:15,040 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:02:36,115 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:02:45,302 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:03:06,362 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:03:12,793 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:03:27,244 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:03:51,758 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:04:12,816 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:04:23,715 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:04:44,763 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:04:53,531 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:05:14,596 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:05:30,252 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:05:51,305 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:06:06,970 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:06:28,020 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:06:43,114 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:07:04,177 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:07:35,499 INFO aiogram.dispatcher: Start polling
+2026-12-26 18:07:50,859 INFO aiogram.dispatcher: Run polling for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
+2026-12-26 18:07:52,108 INFO aiogram.event: Update id=835500963 is handled. Duration 1076 ms by bot id=9041221061
+2026-12-26 18:07:56,633 INFO aiogram.event: Update id=835500961 is handled. Duration 5605 ms by bot id=9041221061
+2026-12-26 18:07:57,641 INFO aiogram.event: Update id=835500965 is handled. Duration 245 ms by bot id=9041221061
+2026-12-26 18:08:02,114 INFO aiogram.event: Update id=835500966 is handled. Duration 975 ms by bot id=9041221061
+2026-12-26 18:08:06,843 INFO aiogram.event: Update id=835500967 is handled. Duration 765 ms by bot id=9041221061
+2026-12-26 18:08:08,922 ERROR bot: Ошибка обработчика
+Traceback (most recent call last):
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\bot\handlers.py", line 54, in start
+    await message.answer(WELCOME, reply_markup=kb.main_menu())
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\methods\base.py", line 65, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\bot.py", line 545, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\base.py", line 268, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jungl\OneDrive\Рабочий стол\sunryse_bot_stage1\sunryse_bot\.venv\Lib\site-packages\aiogram\client\session\aiohttp.py", line 243, in make_request
+    raise error from None
+aiogram.exceptions.TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-12-26 18:08:09,373 INFO aiogram.event: Update id=835500962 is handled. Duration 18344 ms by bot id=9041221061
+2026-12-26 18:08:15,286 INFO aiogram.event: Update id=835500968 is handled. Duration 577 ms by bot id=9041221061
+2026-12-26 18:08:27,716 INFO aiogram.event: Update id=835500969 is handled. Duration 384 ms by bot id=9041221061
+2026-12-26 18:08:48,073 INFO aiogram.event: Update id=835500970 is handled. Duration 270 ms by bot id=9041221061
+2026-12-26 18:09:18,153 INFO aiogram.event: Update id=835500971 is handled. Duration 851 ms by bot id=9041221061
+2026-12-26 18:09:27,164 INFO aiogram.event: Update id=835500972 is handled. Duration 905 ms by bot id=9041221061
+2026-12-26 18:09:29,926 INFO aiogram.event: Update id=835500973 is handled. Duration 860 ms by bot id=9041221061
+2026-12-26 18:09:47,156 INFO aiogram.event: Update id=835500974 is handled. Duration 2539 ms by bot id=9041221061
+2026-12-26 18:10:22,313 INFO aiogram.event: Update id=835500975 is handled. Duration 952 ms by bot id=9041221061
+2026-12-26 18:10:25,182 INFO aiogram.event: Update id=835500976 is handled. Duration 767 ms by bot id=9041221061
+2026-12-26 18:10:28,228 INFO aiogram.event: Update id=835500977 is handled. Duration 490 ms by bot id=9041221061
+2026-12-26 18:10:33,111 INFO aiogram.event: Update id=835500978 is handled. Duration 602 ms by bot id=9041221061
+2026-12-26 18:10:41,784 INFO aiogram.event: Update id=835500979 is handled. Duration 393 ms by bot id=9041221061
+2026-12-26 18:10:49,967 INFO aiogram.event: Update id=835500980 is handled. Duration 170 ms by bot id=9041221061
+2026-12-26 18:10:53,738 INFO aiogram.event: Update id=835500981 is handled. Duration 736 ms by bot id=9041221061
+2026-12-26 18:11:14,972 INFO aiogram.event: Update id=835500982 is handled. Duration 3577 ms by bot id=9041221061
+2026-12-26 18:11:33,435 INFO aiogram.event: Update id=835500983 is handled. Duration 2371 ms by bot id=9041221061
+2026-12-26 18:15:48,333 INFO aiogram.dispatcher: Polling stopped
+2026-12-26 18:15:48,336 ERROR aiogram.dispatcher: Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-12-26 18:15:48,337 WARNING aiogram.dispatcher: Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9041221061)
+2026-12-26 18:15:48,592 INFO aiogram.dispatcher: Polling stopped for bot @SunrySe_Stars_bot id=9041221061 - 'SunrySe • Покупка звёзд'
